@@ -1,6 +1,6 @@
-# Sigma Productions – Pterodactyl & Pelican Eggs
+# OrdiStudios – Pterodactyl & Pelican Eggs
 
-This repository contains **Pterodactyl / Pelican eggs** maintained by **Sigma Productions**, providing preconfigured setups for **web hosting** (with WordPress support) and **internet radio streaming** (Icecast2 + Liquidsoap).  
+This repository contains **Pterodactyl / Pelican eggs** maintained by **OrdiStudios**, providing preconfigured setups for **web hosting** (with WordPress support) and **internet radio streaming** (Icecast2 + Liquidsoap).  
 
 ---
 
@@ -58,4 +58,4 @@ Run your own **internet radio station** with streaming and automation.
 - Webhost Egg originally forked & edited from [tenten8401/pterodactyl-nginx](https://gitlab.com/tenten8401/pterodactyl-nginx)  
 - Provided under the [MIT License](LICENSE).  
 
-© 2024–2025 **Sigma Productions**. All rights reserved.  
+© 2025–2026 **OrdiStudios**. All rights reserved.  
